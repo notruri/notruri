@@ -1,7 +1,7 @@
-### 💫 [heya! i'm ruri](https://github.com/Ruewii)
-<i>i like programming, software and web engineering</i>
+### 💫 [heya! i'm ruri](https://git.ruri.one/ruri)
+<i>i like programming</i>
 
-<img src="assets/kana.png" width="1000" />
+<!--<img src="assets/kana.png" width="1000" />-->
 
 ### does
 - high and low level programming
