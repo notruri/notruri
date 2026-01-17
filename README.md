@@ -1,5 +1,5 @@
 ### 💫 [heya! i'm ruri](https://git.ruri.one/ruri)
-<i>i like programming</i>
+<i>i like to program and tinker stuff, cause why not?</i>
 
 <!--<img src="assets/kana.png" width="1000" />-->
 
