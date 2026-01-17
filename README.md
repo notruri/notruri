@@ -20,7 +20,7 @@
 <summary>workstations</summary>
 
 ```bash
-INTEL Xeon E5-2699 v3 Turbo Unlocked @ 24x3.6GHz
+Intel(R) Xeon(R) E5-2699 v3 Turbo Unlocked @ 24x3.6gHz
 NVIDIA RTX 3060 LHR OC
 SAMSUNG DDR4 2x32GB @ 2133mHz
 MICROSOFT Windows 11 24h2 Enterprise LTSC
@@ -36,8 +36,12 @@ A1 4 cores + 24GB
 RockyLinux 9.6 Blue Onyx (arm64)
 ```
 ```bash
-INTEL Xeon E3-1230 v6 @ 8x3.5GHz
+Intel(R) Xeon(R) E3-1230 v6 @ 8x3.5gHz
 RockyLinux 9.6 Blue Onyx (x86_64)
+```
+```bash
+Intel(R) Xeon(R) E5-2630 v3 @ 32x2.4gHz
+Fedora Linux 43 (Server Edition) x86_64
 ```
 </details>
 
